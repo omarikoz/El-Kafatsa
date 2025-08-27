@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Kafatsa</title>
+</head>
+<!-- ...existing code... -->
+<body style="color: rgb(17, 2, 65); background: linear-gradient(135deg, #111 0%, #444 100%); min-height: 100vh;">
+<!-- ...existing code... -->
+    <h1 style="color: darkred; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 40px;">El Kafatsa</h1>
+<p style="color: darkred; font-size: large; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Karim Mohammed Reda / Mohammed Ahmed Essam / Omar Ahmed Nabil / Abdelrahman Mohammed /
+    Abdelrahman Mahmoud / Marawan Mohammed / Hashem Khaled / Zyad Amr Mahmoud</p>
+
+<br>
+<img src="4cb90fed-1fe9-4dbd-b503-6953c084acee.JPG" alt="Image" height="300px" width="250px" />
+<img src="85c37772-3df6-4a6f-8587-187ea326b3df.JPG" alt="Image" height="300px" width="250px" />
+<img src="86acdc0d-237b-4f19-98e3-295210f36648.JPG" alt="Image" height="300px" width="250px" />
+<img src="696d6ed8-7a2a-4774-bdad-1873be0df3a9.JPG" alt="Image" height="300px" width="250px" />
+<img src="2671473f-c831-4e75-bec0-b4c8137b9e0a.JPG" alt="Image" height="300px" width="250px" />
+<img src="a361cb17-edea-459c-8823-7523898be24b.JPG" alt="Image" height="300px" width="250px" />
+<img src="bd6f990d-fe66-4b77-ac3d-810c780b7d0d.JPG" alt="Image" height="300px" width="250px" />
+<img src="d6789526-22f3-437c-83a1-22c1c13e5468.JPG" alt="Image" height="300px" width="250px" />
+<img src="IMG_6827.jpg" alt="Image" height="300px" width="250px" />
+<img src="IMG_6828.jpg" alt="Image" height="300px" width="250px" />
+<img src="IMG_6829.jpg" alt="Image" height="300px" width="250px" />
+<!-- ...existing code... -->
+<textarea id="feedback" placeholder="Etfadal Ool Ra2yak Fel Website!"></textarea>
+<button id="submitBtn" style="background-color: rgb(0, 0, 0); color: aliceblue; border: none; padding: 8px;">Doos Hena Ashan Teb3at Ra2yak!</button>
+
+<script>
+document.getElementById('submitBtn').onclick = function() {
+    const feedback = document.getElementById('feedback').value;
+    fetch('https://discord.com/api/webhooks/1410346498020868136/4Y0sCRhFaxjqFLDfOgSFN62vuDGSvnKcBAnt0VB5cbZzGjPP8FvgfOFrP2JwsZqR3PA1', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ content: feedback })
+    }).then(response => {
+        if (response.ok) {
+            alert('Feedback sent!');
+        } else {
+            alert('Failed to send feedback.');
+        }
+    });
+};
+</script>
+<!-- ...existing code... -->
+</body>
+</html>
